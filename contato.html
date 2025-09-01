@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Inicial</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contato.css">
+</head>
+<body>
+    <!--Link das abas do site-->
+    <header class="column">
+        
+        <div id="menu">
+            <a href="index.html"><button>Home</button></a>
+        </div>
+
+        <!--mais abas-->
+        <div id="links">
+            <a href="sobre-mim.html"> <button type="button">Sobre mim</button> </a>
+            <a href="formação.html"><button type="button">Formação</button> </a>
+            <a href="portifolio.html"><button type="button">Portifólio</button> </a>
+            <a href="contato.html"><button type="button">Contato</button> </a>
+        </div>
+    </header>
+    <section>
+        <h2>Preencha os campos abaixo</h2>
+
+
+        <!--Aba de contato-->
+        <div class="center">
+                <dl> Informações para Contato
+                    <dd>Nome: <input type="text" class="colorStyle" id="nomeContato"></dd>
+                    <dd>Email: <input type="email" name="" class="colorStyle" id="email"></dd>
+                    <dd>Mensagem: <textarea name="" class="colorStyle" id="msg"></textarea> <br> </dd>
+                    <button type="button" style="display: flex;justify-self: center;" id="btn">Enviar</button>
+                </dl>
+            
+            <footer>
+                Whatsapp: (11) xxxxx-xxxx
+            </footer>
+        </div>
+        
+    </section>
+
+
+    <script src="contato.js"></script>
+</body>
+</html>
